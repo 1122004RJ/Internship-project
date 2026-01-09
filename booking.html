@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <h1 class="logo">ExploreWorld</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="booking.html">Booking</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+
+<section class="section booking-section">
+    <div class="booking-card">
+        <h2>Book Your Dream Trip</h2>
+        <p>Fill the details and we’ll handle the rest ✈️</p>
+
+        <form id="bookingForm">
+
+            <div class="input-group">
+                <input type="text" required>
+                <label>Full Name</label>
+            </div>
+
+            <div class="input-group">
+                <input type="email" required>
+                <label>Email Address</label>
+            </div>
+
+            <div class="input-group">
+                <select required>
+                    <option value="" disabled selected></option>
+                    <option>3 Days</option>
+                    <option>7 Days</option>
+                    <option>15 Days</option>
+                </select>
+                <label>Tour Package</label>
+            </div>
+
+            <div class="input-group">
+                <input type="date" required>
+                <label>Travel Date</label>
+            </div>
+
+            <button type="submit" class="book-btn">
+                Confirm Booking
+            </button>
+
+        </form>
+    </div>
+</section>
+<footer class="footer">
+    <p>© 2026 ExploreWorld. All rights reserved.</p>
+
+    <p class="footer-links">
+        Follow us on 
+        <a 
+            href="https://www.linkedin.com/company/flikt-technology-web-solutions/posts/?feedView=all" 
+            target="_blank" 
+            rel="noopener noreferrer"
+        >
+            LinkedIn
+        </a>
+    </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

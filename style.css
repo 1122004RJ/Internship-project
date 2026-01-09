@@ -1,0 +1,359 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: #0a2540;
+    color: white;
+}
+
+.navbar nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    background: rgba(0,0,0,0.6);
+    padding: 30px;
+    color: white;
+    text-align: center;
+}
+
+.hero button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background: orange;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section.light {
+    background: #f4f4f4;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* FORM */
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, select, button {
+    padding: 12px;
+}
+
+.footer {
+    background: #0a2540;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.footer-links {
+    margin-top: 8px;
+    font-size: 0.9rem;
+}
+
+.footer a {
+    color: #00e5ff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* BOOKING PAGE BACKGROUND */
+.booking-section {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+        135deg,
+        rgba(0, 229, 255, 0.2),
+        rgba(29, 233, 182, 0.2)
+    );
+}
+
+/* GLASS CARD */
+.booking-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(14px);
+    padding: 40px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 20px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.booking-card h2 {
+    margin-bottom: 10px;
+}
+
+.booking-card p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    margin-bottom: 25px;
+}
+
+/* INPUT GROUP */
+.input-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 14px 12px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(0,0,0,0.3);
+    outline: none;
+    font-size: 1rem;
+}
+
+.input-group label {
+    position: absolute;
+    left: 12px;
+    top: 14px;
+    font-size: 0.9rem;
+    color: rgba(0,0,0,0.6);
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+
+/* FLOATING LABEL */
+.input-group input:focus + label,
+.input-group input:valid + label,
+.input-group select:focus + label,
+.input-group select:valid + label {
+    top: -8px;
+    font-size: 0.75rem;
+    color: #00bcd4;
+}
+
+/* BUTTON */
+.book-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #00e5ff, #1de9b6);
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.book-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(0,229,255,0.4);
+}
+
+.input-group input[type="date"] {
+    padding-top: 25px;
+}
+
+
+/* MOBILE */
+@media (max-width: 480px) {
+    .booking-card {
+        padding: 30px 20px;
+    }
+}
+
+.about-section {
+    background: linear-gradient(
+        135deg,
+        #f7fafa,
+        #eefbff
+    );
+}
+
+.about-container {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-intro {
+    font-size: 1.05rem;
+    margin: 20px 0 40px;
+    color: #444;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.about-block {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-block:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.about-block h3 {
+    margin-bottom: 10px;
+    color: #00bcd4;
+}
+
+.about-block p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+.centeralize{
+    grid-column: 1 / -1;          
+    max-width: 500px;             
+    margin: 20px auto 0;          
+   }
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* CONTACT PAGE BACKGROUND */
+.contact-section {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+        135deg,
+        rgba(41, 121, 255, 0.15),
+        rgba(124, 77, 255, 0.15)
+    );
+}
+
+/* CONTACT CARD */
+.contact-card {
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(14px);
+    padding: 40px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 20px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+.contact-card h2 {
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    margin-bottom: 25px;
+}
+
+/* TEXTAREA FIX */
+.input-group textarea {
+    resize: none;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(0,0,0,0.3);
+    padding: 14px 12px;
+    font-size: 1rem;
+    outline: none;
+}
+
+/* FLOATING LABEL FOR TEXTAREA */
+.input-group textarea:focus + label,
+.input-group textarea:valid + label {
+    top: -8px;
+    font-size: 0.75rem;
+    color: #7c4dff;
+}
+
+/* BUTTON */
+.contact-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #2979ff, #7c4dff);
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(124,77,255,0.4);
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+    .contact-card {
+        padding: 30px 20px;
+    }
+}
